@@ -1,0 +1,3 @@
+Welcome to the R-Basics Wiki!
+
+Here, I will go over some basics of using R using ...
